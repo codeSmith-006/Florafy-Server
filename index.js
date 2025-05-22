@@ -1,6 +1,6 @@
 const express = require("express");
 const cors = require("cors");
-const { MongoClient, ServerApiVersion } = require("mongodb");
+const { MongoClient, ServerApiVersion, ObjectId } = require("mongodb");
 
 //* creating app with express
 const app = express();
@@ -159,11 +159,41 @@ async function run() {
       }
     });
 
+
+
     // show gardeners tips data in the server web as api
     app.get('/gardeners-tips', async (req, res) => {
-      const data = await gardenersTipsCollection.find().toArray();
+      const cursor = gardenersTipsCollection.find();
+      const data = await cursor.toArray();
       res.send(data)
     })
+
+    // show single tips data
+    app.get('/gardeners-tips/:id', async (req, res) => {
+      const id = req.params.id;
+      const query = {_id: new ObjectId(id)};
+      const result = await gardenersTipsCollection.findOne(query);
+      res.send(result)
+    })
+
+    // updating the tips data for like count with patch
+    app.patch('/gardeners-tips/:id', async (req, res) => {
+      const data = req.body;
+      console.log(data.totalLiked)
+      const dataNum = data.totalLiked
+      const id = req.params.id;
+      console.log(id)
+      const filter = {_id: new ObjectId(id)}
+      const patchData = {
+        $set: {
+          likeCount: dataNum
+        }
+      }
+      console.log(filter, patchData)
+      const result = await gardenersTipsCollection.updateOne(filter, patchData);
+      res.send(result)
+    })
+
     
   } finally {
     // Ensures that the client will close when you finish/error
