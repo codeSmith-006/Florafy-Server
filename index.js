@@ -189,8 +189,15 @@ async function run() {
           likeCount: dataNum
         }
       }
-      console.log(filter, patchData)
       const result = await gardenersTipsCollection.updateOne(filter, patchData);
+      res.send(result)
+    })
+
+    // get id for delete single tips for each user
+    app.delete('/gardeners-tips/:id', async(req, res) => {
+      const id = req.params.id;
+      const  query = {_id: new ObjectId(id)};
+      const result = await gardenersTipsCollection.deleteOne(query);
       res.send(result)
     })
 
