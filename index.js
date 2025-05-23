@@ -42,100 +42,128 @@ async function run() {
 
     // save gardeners data into database
     const gardenersDataJson = [
-      {
-        id: 1,
-        name: "Lily Green",
-        photo: "https://i.ibb.co/h1BCGFH6/urban-female-gardener-Brooklyn.jpg",
-        location: "New York, USA",
-        bio: "Passionate about urban gardening and balcony plants.",
-        active: "true",
-      },
-      {
-        id: 2,
-        name: "Rajesh Kumar",
-        photo: "https://i.ibb.co/jkhpq6kQ/man-gardening-in-backyard-Denver.jpg",
-        location: "Mumbai, India",
-        bio: "Expert in hydroponics and indoor plants.",
-        active: "true",
-      },
-      {
-        id: 3,
-        name: "Maya Lopez",
-        photo: "/images/gardeners/maya.jpg",
-        location: "Mexico City, Mexico",
-        bio: "Loves composting and organic gardening.",
-        active: "false",
-      },
-      {
-        id: 4,
-        name: "Oliver Smith",
-        photo: "https://i.ibb.co/ymtkdDp7/man-with-greenhouse-Seattle.jpg",
-        location: "London, UK",
-        bio: "Specializes in vertical gardens and green walls.",
-        active: "true",
-      },
-      {
-        id: 5,
-        name: "Sofia Petrova",
-        photo: "/images/gardeners/sofia.jpg",
-        location: "Moscow, Russia",
-        bio: "Focus on sustainable gardening techniques.",
-        active: "false",
-      },
-      {
-        id: 6,
-        name: "Daniel Kim",
-        photo: "https://i.ibb.co/1BPggS4/male-gardener-with-plants-Austin.jpg",
-        location: "Seoul, South Korea",
-        bio: "Enjoys bonsai and miniature gardening.",
-        active: "true",
-      },
-      {
-        id: 7,
-        name: "Emma Johnson",
-        photo: "https://ibb.co/1GVjB3Qn",
-        location: "Sydney, Australia",
-        bio: "Loves community gardening and workshops.",
-        active: "true",
-      },
-      {
-        id: 8,
-        name: "Mohamed Ali",
-        photo: "/images/gardeners/mohamed.jpg",
-        location: "Cairo, Egypt",
-        bio: "Expert in desert plants and xeriscaping.",
-        active: "false",
-      },
-      {
-        id: 9,
-        name: "Chloe Martin",
-        photo:
-          "https://i.ibb.co/xKDK42Z6/woman-balcony-garden-San-Francisco.jpg",
-        location: "Paris, France",
-        bio: "Passionate about flower gardening and pollinators.",
-        active: "true",
-      },
-      {
-        id: 10,
-        name: "Juan Carlos",
-        photo: "/images/gardeners/juan.jpg",
-        location: "Bogotá, Colombia",
-        bio: "Focus on edible gardens and local plants.",
-        active: "false",
-      },
-    ];
+  {
+    "name": "Alice Green",
+    "age": 34,
+    "gender": "Female",
+    "status": "Active",
+    "experience": "5 years in vertical gardening and composting",
+    "image": "https://i.ibb.co/k2nvzpBy/young-woman-gardening-flowers-Portland.jpg",
+    "email": "alice.green@example.com",
+    "totalSharedTips": 8
+  },
+  {
+    "name": "Tom Leafman",
+    "age": 42,
+    "gender": "Male",
+    "status": "Active",
+    "experience": "10 years in indoor plant care and hydroponics",
+    "image": "https://i.ibb.co/ymtkdDp7/man-with-greenhouse-Seattle.jpg",
+    "email": "tom.leafman@example.com",
+    "totalSharedTips": 14
+  },
+  {
+    "name": "Sara Bloom",
+    "age": 29,
+    "gender": "Female",
+    "status": "Active",
+    "experience": "4 years in balcony gardening and pest control",
+    "image": "https://i.ibb.co/sd17xW7h/f4.jpg",
+    "email": "sara.bloom@example.com",
+    "totalSharedTips": 6
+  },
+  {
+    "name": "James Oak",
+    "age": 51,
+    "gender": "Male",
+    "status": "Active",
+    "experience": "20+ years in organic farming and herbal gardens",
+    "image": "https://i.ibb.co/jkhpq6kQ/man-gardening-in-backyard-Denver.jpg",
+    "email": "james.oak@example.com",
+    "totalSharedTips": 20
+  },
+  {
+    "name": "Lily Terra",
+    "age": 38,
+    "gender": "Female",
+    "status": "Active",
+    "experience": "7 years in soil management and compost systems",
+    "image": "https://i.ibb.co/TDVvPv25/f1.jpg",
+    "email": "lily.terra@example.com",
+    "totalSharedTips": 12
+  },
+  {
+    "name": "Noah Sprout",
+    "age": 25,
+    "gender": "Male",
+    "status": "Active",
+    "experience": "3 years in urban gardening and DIY planters",
+    "image": "https://i.ibb.co/1BPggS4/male-gardener-with-plants-Austin.jpg",
+    "email": "noah.sprout@example.com",
+    "totalSharedTips": 5
+  },
+  {
+    "name": "Emma Root",
+    "age": 33,
+    "gender": "Female",
+    "status": "Inactive",
+    "experience": "6 years in aquaponics and flower gardening",
+    "image": "https://i.ibb.co/23xJTMZQ/f3.jpg",
+    "email": "emma.root@example.com",
+    "totalSharedTips": 10
+  },
+  {
+    "name": "Oliver Moss",
+    "age": 45,
+    "gender": "Male",
+    "status": "Inactive",
+    "experience": "15 years in bonsai and native plant preservation",
+    "image": "https://i.ibb.co/W4vg4kQ1/m1.jpg",
+    "email": "oliver.moss@example.com",
+    "totalSharedTips": 18
+  },
+  {
+    "name": "Chloe Fern",
+    "age": 28,
+    "gender": "Female",
+    "status": "Inactive",
+    "experience": "3 years in container gardening and seed saving",
+    "image": "https://i.ibb.co/V0bTrbzh/f2.jpg",
+    "email": "chloe.fern@example.com",
+    "totalSharedTips": 4
+  },
+  {
+    "name": "Liam Rooter",
+    "age": 39,
+    "gender": "Male",
+    "status": "Inactive",
+    "experience": "8 years in permaculture and edible landscapes",
+    "image": "https://i.ibb.co/W4vg4kQ1/m1.jpg",
+    "email": "liam.rooter@example.com",
+    "totalSharedTips": 9
+  }
+];
 
-    const result = await gardenersCollection.insertMany(gardenersDataJson);
+  const bulkOps = gardenersDataJson.map(item => ({
+    updateOne: {
+      filter: {email: item.email},
+      update: {$set: item},
+      upsert: true
+    }
+  }));
 
-    // get gardeners data from data base
+    const result = await gardenersCollection.bulkWrite(bulkOps);
 
-    // const gardenersData = await gardenersCollection.find().toArray();
+    app.get('/all-gardeners', async (req, res) => {
+      const allGardeners = await gardenersCollection.find().toArray();
+      res.send(allGardeners)
+    })
 
     // set gardeners data into api /gardeners-details
     app.get("/gardeners-active", async (req, res) => {
       try {
         const sortedData = await gardenersCollection
-          .find({ active: "true" })
+          .find({ status: "Active" })
           .limit(6)
           .toArray();
 
@@ -177,16 +205,15 @@ async function run() {
     })
 
     // updating the tips data for like count with patch
-    app.patch('/gardeners-tips/:id', async (req, res) => {
+    app.patch('/gardeners-tips/like/:id', async (req, res) => {
       const data = req.body;
-      console.log(data.totalLiked)
       const dataNum = data.totalLiked
       const id = req.params.id;
-      console.log(id)
       const filter = {_id: new ObjectId(id)}
       const patchData = {
         $set: {
-          likeCount: dataNum
+          likeCount: dataNum,
+
         }
       }
       const result = await gardenersTipsCollection.updateOne(filter, patchData);
@@ -196,11 +223,30 @@ async function run() {
     // get id for delete single tips for each user
     app.delete('/gardeners-tips/:id', async(req, res) => {
       const id = req.params.id;
+      console.log(id)
       const  query = {_id: new ObjectId(id)};
       const result = await gardenersTipsCollection.deleteOne(query);
       res.send(result)
     })
 
+    // update the users submitted tips
+    app.patch('/gardeners-tips/update/:id', async (req, res) => {
+      const id = req.params.id;
+      const filter = {_id: new ObjectId(id)};
+      console.log(req.body)
+      const updateDoc = {
+        $set: req.body
+      }
+
+      const result = await gardenersTipsCollection.updateOne(filter, updateDoc)
+      res.send(result)
+    })
+
+    // get top trending tips data
+    app.get('/top-trending', async (req, res) => {
+      const sortedData = await gardenersTipsCollection.find().sort({likeCount: -1}).limit(6).toArray();
+      res.send(sortedData)
+    })
     
   } finally {
     // Ensures that the client will close when you finish/error
