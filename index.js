@@ -198,7 +198,6 @@ async function run() {
     // show single tips data
     app.get("/gardeners-tips/:id", async (req, res) => {
       const id = req.params.id;
-      console.log(id)
 
       if (!ObjectId.isValid(id)) {
         console.warn("Invalid ID:", id);
